@@ -2,9 +2,7 @@
 
 ## Instance parameters
 
-- `int width` bounding box for placement collision
-- `int height` bounding box for placement collision
-- `int length` bounding box for placement collision
+- `int width, height, length` size of bounding box for placement collision
 - `TBD` position/direction of every door
 
 ## Abstract methods to override
