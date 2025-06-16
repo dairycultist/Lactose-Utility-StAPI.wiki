@@ -1,4 +1,4 @@
-# BlockWrapper \[interface]
+<*interface*>
 
 Lambda function optionally used by [Placer](https://github.com/dairycultist/Lactose-Utility-StAPI/wiki/Placer) to dynamically determine the block to be placed.
 
