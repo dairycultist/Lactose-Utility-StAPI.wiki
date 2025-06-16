@@ -1,4 +1,4 @@
-# GlobalPlacer \[extends Placer]
+<*extends Placer*>
 
 Has expected behaviour for placing in global space.
 
