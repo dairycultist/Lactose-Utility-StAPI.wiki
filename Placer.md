@@ -1,5 +1,15 @@
 # Placer \[abstract]
 
-- Has three basic utilities: `placeBlock(...)`, `fillRect(...)`, and `hollowRect(...)`
-  - The rect utilities are implemented by using `placeBlock`; Only `placeBlock` must be implemented when extended (for every overloading!)
-- Each utility is overloaded so it either takes `(int blockId)`, `(int blockId, int meta)`, or `(BlockWrapper block)`
+## Methods
+
+- `fillRect(...)`
+- `hollowRect(...)`
+
+> [!TIP]
+> The rect utilities are implemented by using `placeBlock` and so need not be overridden.
+
+## Abstract methods to override
+
+- `placeBlock(int x, int y, int z, int blockId)`
+- `placeBlock(int x, int y, int z, int blockId, int meta)`
+- `placeBlock(int x, int y, int z, BlockWrapper block)`
