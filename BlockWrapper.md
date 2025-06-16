@@ -1,6 +1,6 @@
 # BlockWrapper \[interface]
 
-Lambda function used by Placer to dynamically determine the block to be placed.
+Lambda function used by [Placer](https://github.com/dairycultist/Lactose-Utility-StAPI/wiki/Placer) to dynamically determine the block to be placed.
 
 ## Abstract methods to override
 
