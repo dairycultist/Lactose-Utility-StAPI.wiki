@@ -1,4 +1,4 @@
-<*extends Placer*>
+<*extends [Placer](https://github.com/dairycultist/Lactose-Utility-StAPI/wiki/Placer)*>
 
 Has expected behaviour for placing in global space.
 
