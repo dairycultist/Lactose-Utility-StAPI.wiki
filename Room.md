@@ -1,4 +1,4 @@
-# Room \[abstract]
+<*abstract*>
 
 ## Instance parameters
 
