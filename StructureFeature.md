@@ -1,4 +1,4 @@
-# StructureFeature \[extends Feature]
+<*extends Feature*>
 
 ## Instance parameters
 
