@@ -1,6 +1,6 @@
 <*extends [Placer](https://github.com/dairycultist/Lactose-Utility-StAPI/wiki/Placer)*>
 
-Has expected behaviour for placing in global space.
+Methods implemented from Placer have expected behaviour for placing in global space.
 
 ## Instance parameters
 
