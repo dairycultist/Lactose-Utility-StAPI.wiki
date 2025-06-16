@@ -1,4 +1,15 @@
 <*extends [Placer](https://github.com/dairycultist/Lactose-Utility-StAPI/wiki/Placer)*>
 
-- Must instance with a world, random, position, width/height/length, and direction enum
-- Utilities handle position and rotation automatically
+Methods implemented from Placer handle position and rotation within the bounding box defined via instance parameters automatically.
+
+## Instance parameters
+
+- `World world`
+- `Random random`
+- `int x, y, z` position of bounding box in the world
+- `int width, height, length` size of bounding box
+- `TBD` direction (enum?)
+
+## Methods
+
+See superclass [Placer](https://github.com/dairycultist/Lactose-Utility-StAPI/wiki/Placer).
